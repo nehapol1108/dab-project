@@ -1,0 +1,12 @@
+resources:
+  pipelines:
+    pipeline_sales_pipeline:
+      name: sales-pipeline
+      libraries:
+        - glob:
+            include: ../../src/sales-pipeline/transformations/**
+      schema: default
+      photon: true
+      catalog: dab_test
+      serverless: true
+      root_path: ../../src/sales-pipeline
